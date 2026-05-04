@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio </title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .skills-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .skills-col-title {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .soft-skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+    .soft-skill-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .soft-skill-card:hover { border-color: rgba(9, 255, 1, 0.4); transform: translateY(-3px); }
+    .soft-skill-icon { font-size: 1.8rem; margin-bottom: 0.75rem; display: block; }
+    .soft-skill-card h4 { font-family: var(--font-display); font-size: 1rem; color: var(--white); margin-bottom: 0.25rem; }
+    .soft-skill-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+
+    .tools-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    .tool-badge {
+      padding: 0.5rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .tool-badge:hover { border-color: var(--accent); color: var(--accent); }
+
+    @media (max-width:900px) {
+      .skills-layout { grid-template-columns: 1fr; gap: 3rem; }
+      .soft-skill-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">A P S.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-content">
+      <div class="section-label">What I know</div>
+      <h1 style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,4rem);font-weight:900;letter-spacing:-0.03em;color:var(--white);">My Skills</h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="skills-layout">
+      <!-- Technical Skills -->
+      <div>
+        <div class="section-label">Technical</div>
+        <div class="skills-col-title">Hard Skills</div>
+
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>HTML5</span><span>45%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:45%"></div></div>
+        </div>
+        
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Responsive Design</span><span>50%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:50%"></div></div>
+        </div>
+        
+        
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Git &amp; GitHub</span><span>60%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:60%"></div></div>
+        </div>
+        
+
+        <!-- mga tools na ginagamit  -->
+        <div class="section-label" style="margin-top:2.5rem;">Tools &amp; Technologies</div>
+        <div class="tools-grid">
+          <span class="tool-badge">VS Code</span>
+          <span class="tool-badge">GitHub Pages</span>
+          <span class="tool-badge">Canva</span>
+          
+        </div>
+      </div>
+
+      <!-- mga soft skills  -->
+      <div>
+        <div class="section-label">eto ang personality ko</div>
+        <div class="skills-col-title">Soft Skills</div>
+
+        <div class="soft-skill-grid">
+          <div class="soft-skill-card">
+            <span class="soft-skill-icon">🗣️</span>
+            <h4>communication</h4>
+            <p>maayus na pakikipag communicate sa iba at pag tulong.</p>
+          </div>
+          <div class="soft-skill-card">
+            <span class="soft-skill-icon">🤝</span>
+            <h4>Teamwork</h4>
+            <p>pakikipag tulungan sa iba para maging maganda ang kalalabasan ng project.</p>
+          </div>
+          <div class="soft-skill-card">
+            <span class="soft-skill-icon">💡</span>
+            <h4>Problem Solving</h4>
+            <p>Breaking down complex challenges into manageable, logical steps.</p>
+          </div>
+          <div class="soft-skill-card">
+            <span class="soft-skill-icon">⏱️</span>
+            <h4>Time Management</h4>
+            <p>Meeting deadlines and balancing multiple tasks efficiently.</p>
+          </div>
+          <div class="soft-skill-card">
+            <span class="soft-skill-icon">🎯</span>
+            <h4>Attention to Detail</h4>
+            <p>Delivering pixel-perfect work with careful review and testing.</p>
+          </div>
+        </div>
+
+        <!-- mga natutunan kopalang ngayon -->
+        <div style="margin-top:2.5rem; padding:1.5rem; background:var(--card); border:1px solid rgba(232,197,71,0.2); border-radius:12px;">
+          <div class="section-label">Currently Learning</div>
+          <p style="color:var(--muted); font-size:0.88rem; margin-bottom:1rem;">Always growing and expanding my learning.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <span class="tag tag-accent">html,</span>
+            <span class="tag tag-purple">CSS,</span>
+            <span class="tag tag-red">intermedaite programming / c#,</span>
+            <span class="tag tag-accent"> database management  </span>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>© 2025 Zean pacho · Built with HTML &amp; CSS · <a href="index.html">Back to top ↑</a></p>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
